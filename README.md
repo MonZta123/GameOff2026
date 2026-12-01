@@ -41,3 +41,7 @@ Use exactly this Wwise version. A newer version may upgrade the Wwise project.
 ## Third-party software
 
 Wwise is © Audiokinetic Inc. and is subject to its own license terms.
+
+## AI disclosure
+
+The README and the `.gitignore` were written by AI. All other code and assets were created by the team.
