@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{3059A6CE-8152-4CD2-BEA9-69E98BB60D65}",
     "Language": "SFX",
-    "Hash": "{04C5B5CF-024B-8919-B3ED-A4ED54984269}",
+    "Hash": "{EEBE4592-236B-F384-AA07-1664873A3F36}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -304,14 +304,6 @@
       "CachePath": "D8/{D82DA3F7-867E-3D4C-5D16-2080AA24AC7F}.wem"
      },
      {
-      "Id": "135847324",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Pistol_02.wav",
-      "CachePath": "E5/{E5272BBC-3112-CB93-38D1-BBF8BD368C2D}.wem"
-     },
-     {
       "Id": "136911883",
       "Language": "SFX",
       "Streaming": "false",
@@ -424,14 +416,6 @@
       "CachePath": "CB/{CBB2CD99-EF9E-574F-6E38-69080F309432}.wem"
      },
      {
-      "Id": "176489451",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DoorSlideShut.wav",
-      "CachePath": "84/{84588F0D-F544-466D-8A17-B9CA8828A443}.wem"
-     },
-     {
       "Id": "178430245",
       "Language": "SFX",
       "Streaming": "false",
@@ -542,6 +526,14 @@
       "Location": "Memory",
       "ShortName": "FootstepC_02_Tile.wav",
       "CachePath": "FC/{FCC8891A-117F-36AC-54D7-2956C78DF805}.wem"
+     },
+     {
+      "Id": "238493097",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "D_AttackQuip_05.wav",
+      "CachePath": "59/{5913BFAD-55EA-4634-8B6F-AC2F63DC68BA}.wem"
      },
      {
       "Id": "241379826",
@@ -758,14 +750,6 @@
       "Location": "Memory",
       "ShortName": "C_ThrowQuip_V01.wav",
       "CachePath": "D9/{D961ACDB-C52D-4C30-504C-7EFE7CAB8D87}.wem"
-     },
-     {
-      "Id": "380654354",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Pistol_03.wav",
-      "CachePath": "EA/{EA006C6C-2F77-0B10-25B7-9AB3A95FB1AC}.wem"
      },
      {
       "Id": "384635705",
@@ -1144,6 +1128,14 @@
       "CachePath": "53/{53B4BBB3-7D7D-4237-1BB9-8E7E55A0675E}.wem"
      },
      {
+      "Id": "589992553",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "D_AttackQuip_03.wav",
+      "CachePath": "82/{82AE9269-8926-1E62-A4F8-2DDC056FCE6D}.wem"
+     },
+     {
       "Id": "593952616",
       "Language": "SFX",
       "Streaming": "false",
@@ -1512,14 +1504,6 @@
       "CachePath": "A4/{A46F9691-A7E2-808B-5216-3255F71A432B}.wem"
      },
      {
-      "Id": "796238778",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DoorSlideOpen.wav",
-      "CachePath": "85/{853D7AA7-A93B-5A38-81EB-47632EB51429}.wem"
-     },
-     {
       "Id": "799796383",
       "Language": "SFX",
       "Streaming": "false",
@@ -1582,6 +1566,14 @@
       "Location": "Memory",
       "ShortName": "C_ThrowQuip_06.wav",
       "CachePath": "07/{07902C55-2312-5B3A-F5BA-3B9F990B8C39}.wem"
+     },
+     {
+      "Id": "820641460",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "D_AttackQuip_04.wav",
+      "CachePath": "73/{7391B31A-44C5-5DDD-530D-6CFB1AD053D0}.wem"
      },
      {
       "Id": "828278725",
@@ -3422,38 +3414,6 @@
       ]
      },
      {
-      "Id": "2632977701",
-      "Name": "Play_SFX_DoorSlideOpen",
-      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Environment\\Play_SFX_DoorSlideOpen",
-      "GUID": "{388DF802-A380-4E4E-BD1C-F49CD5EE78A3}",
-      "Color": "25",
-      "MaxAttenuation": "100",
-      "DurationType": "OneShot",
-      "DurationMin": "1.0679365",
-      "DurationMax": "1.0679365",
-      "MediaRefs": [
-       {
-        "Id": "796238778"
-       }
-      ]
-     },
-     {
-      "Id": "3287225507",
-      "Name": "Play_SFX_DoorSlideShut",
-      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Environment\\Play_SFX_DoorSlideShut",
-      "GUID": "{32135886-32E2-4FE4-B958-B416DF9B4299}",
-      "Color": "25",
-      "MaxAttenuation": "100",
-      "DurationType": "OneShot",
-      "DurationMin": "0.8900227",
-      "DurationMax": "0.8900227",
-      "MediaRefs": [
-       {
-        "Id": "176489451"
-       }
-      ]
-     },
-     {
       "Id": "704212210",
       "Name": "Play_SFX_DoorSmash",
       "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Environment\\Play_SFX_DoorSmash",
@@ -3993,16 +3953,10 @@
       "MaxAttenuation": "100",
       "DurationType": "OneShot",
       "DurationMin": "0.25172678",
-      "DurationMax": "0.46056023",
+      "DurationMax": "0.29935527",
       "MediaRefs": [
        {
-        "Id": "135847324"
-       },
-       {
         "Id": "277151770"
-       },
-       {
-        "Id": "380654354"
        }
       ]
      },
@@ -4024,7 +3978,16 @@
         "Id": "174024542"
        },
        {
+        "Id": "238493097"
+       },
+       {
         "Id": "437602278"
+       },
+       {
+        "Id": "589992553"
+       },
+       {
+        "Id": "820641460"
        },
        {
         "Id": "846871773"
@@ -5206,6 +5169,6 @@
     ]
    }
   ],
-  "FileHash": "{EBD3A224-7A7A-CD62-21F1-252EDD032BC7}"
+  "FileHash": "{7C60A94F-52A3-E6B8-B8A7-EF46B613890B}"
  }
 }

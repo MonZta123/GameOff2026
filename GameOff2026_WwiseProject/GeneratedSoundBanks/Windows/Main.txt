@@ -41,13 +41,11 @@ Event	ID	Name			Wwise Object Path	Notes
 	2461317983	Play_MUS_ThankYou			\Default Work Unit\MUSIC\Play_MUS_ThankYou	
 	2484137795	Play_SFX_UI_Select			\Default Work Unit\SFX\UI\Play_SFX_UI_Select	
 	2625050970	Play_VO_B_Hit			\Default Work Unit\VO\B\Play_VO_B_Hit	
-	2632977701	Play_SFX_DoorSlideOpen			\Default Work Unit\SFX\Environment\Play_SFX_DoorSlideOpen	
 	2770407763	Play_SFX_Action_C_Defuse			\Default Work Unit\SFX\Actions\Play_SFX_Action_C_Defuse	
 	2920408515	Play_SFX_Pistol			\Default Work Unit\SFX\Weapons\Play_SFX_Pistol	
 	2931902702	Stop_MUS_MissionTransitions			\Default Work Unit\MUSIC\Stop_MUS_MissionTransitions	
 	3049103921	Play_MUS_MissionEnding			\Default Work Unit\MUSIC\Play_MUS_MissionEnding	
 	3272234049	Play_SFX_Attack_A_Swing			\Default Work Unit\SFX\Attacks\Play_SFX_Attack_A_Swing	
-	3287225507	Play_SFX_DoorSlideShut			\Default Work Unit\SFX\Environment\Play_SFX_DoorSlideShut	
 	3385676497	Play_VO_B_Dead			\Default Work Unit\VO\B\Play_VO_B_Dead	
 	3401867411	Play_SFX_BombExplosion			\Default Work Unit\SFX\Weapons\Play_SFX_BombExplosion	
 	3649037401	Stop_MUS_All			\Default Work Unit\MUSIC\Stop_MUS_All	
@@ -154,7 +152,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	121023244	D_HitHeavy_02	.cache\8F\{8F40F2A3-E0C4-8E86-563F-F03C2564F7F9}.wem		\Containers\Default Work Unit\VO\CharacterD\Wind\D_HitHeavy_02		5183
 	121532258	D_AttackQuip_02	.cache\EF\{EF5117EE-FCBA-4014-C2E3-B94CB6F08E7D}.wem		\Containers\Default Work Unit\VO\CharacterD\AttackQuip\D_AttackQuip_02		5783
 	127032397	A_2_CelloPulse	.cache\D8\{D82DA3F7-867E-3D4C-5D16-2080AA24AC7F}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_A\Round_3\MUS_A_2\A_2_CelloPulse		528148
-	135847324	Pistol_02	.cache\E5\{E5272BBC-3112-CB93-38D1-BBF8BD368C2D}.wem		\Containers\Default Work Unit\SFX\Attacks\Dave\AttackPistol\Pistol_02		4628
 	136911883	A_2_StompsClicks	.cache\CD\{CD163921-D45A-F47D-6118-4413C4FD064B}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_D\Round_3\MUS_D_2\Other\A_2_StompsClicks		482927
 	141284948	ABCD_3_DrumsRockF	.cache\EF\{EF45CD23-044A-3D48-92EF-FCC1E2479854}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_B\Round_2\MUS_A_2\Drums\ABCD_3_DrumsRockF		603815
 	146835285	A_Dash_04	.cache\B2\{B2481DD8-3A84-EF5B-9B2E-0A5B8B431A79}.wem		\Containers\Default Work Unit\VO\CharacterA\Dash\A_Dash_04		4278
@@ -169,7 +166,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	173793195	VO_B_Win_05	.cache\CB\{CBD1B00C-9A11-D969-C8AE-67C3F0F56237}.wem		\Containers\Default Work Unit\VO\CharacterB\Win\VO_B_Win_05		30685
 	174024542	Rifle_01	.cache\E1\{E106C38A-0554-A310-BA2C-2E9A22B451DD}.wem		\Containers\Default Work Unit\SFX\Attacks\Renoir\AttackRifle\Rifle_01		25371
 	176081225	B_1_MixedPerc	.cache\CB\{CBB2CD99-EF9E-574F-6E38-69080F309432}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_B\Round_3\MUS_B3\B_1_MixedPerc		108186
-	176489451	DoorSlideShut	.cache\84\{84588F0D-F544-466D-8A17-B9CA8828A443}.wem		\Containers\Default Work Unit\SFX\Environment\DoorSlideShut		13929
 	178430245	FootstepB_04_Concrete	.cache\39\{394E8433-F998-3B07-8A7A-859D50A9DE83}.wem		\Containers\Default Work Unit\SFX\Movement\FootstepsB\Concrete\FootstepB_04_Concrete		4240
 	180084580	UI_Hover	.cache\3C\{3C9449B8-55D7-A76B-CB55-5332B444A2B1}.wem		\Containers\Default Work Unit\SFX\UI\UI_Hover		1652
 	183621196	ABCD_3_BassFunky	.cache\7F\{7FB09322-E920-B473-9006-5C90A1EBE6E1}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_A\Round_3\MUS_A_2\Bass\ABCD_3_BassFunky		472143
@@ -184,6 +180,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	216886389	D_1_WW&G	.cache\6A\{6A097CBE-A8DB-A5B4-DF29-6A1EDB1378E2}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_D\Round_3\MUS_D_2\D_1_WW&G		231494
 	231962521	FootstepB_01_Concrete	.cache\DF\{DF39F5AB-89E2-A1CB-EDB4-9809AD80C2E0}.wem		\Containers\Default Work Unit\SFX\Movement\FootstepsB\Concrete\FootstepB_01_Concrete		4752
 	236178618	FootstepC_02_Tile	.cache\FC\{FCC8891A-117F-36AC-54D7-2956C78DF805}.wem		\Containers\Default Work Unit\SFX\Movement\FootstepsC\Tile\FootstepC_02_Tile		6768
+	238493097	D_AttackQuip_05	.cache\59\{5913BFAD-55EA-4634-8B6F-AC2F63DC68BA}.wem		\Containers\Default Work Unit\VO\CharacterD\AttackQuip\D_AttackQuip_05		16119
 	241379826	VO_B_Dodge_05	.cache\B2\{B2888E0B-9013-C564-72DF-500229A0FAC4}.wem		\Containers\Default Work Unit\VO\CharacterB\Dodge\Quip or Silence\VO_B_Dodge_05		15121
 	246224501	MUS_EnterHomeEnd_Loop	.cache\60\{603E168F-A2D2-7E72-B0E3-D8F53ACF3B9A}.wem		\Containers\Default Work Unit\MUSIC\MUS_ThankYou\MUS_EnterHomeEnd_Loop\MUS_EnterHomeEnd_Loop		753650
 	249038957	VO_B_Hack_02	.cache\F4\{F422434D-36CC-E224-C3F3-4CF3A7291F26}.wem		\Containers\Default Work Unit\VO\CharacterB\Hack\VO_B_Hack_02		33717
@@ -211,7 +208,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	366008783	D_Select_04	.cache\B4\{B488E3F6-7C4A-4463-5FB9-E42C091CD4AC}.wem		\Containers\Default Work Unit\VO\CharacterSelect\Select_D\D_Select_04		10300
 	369065416	FootstepB_04_Tile	.cache\11\{11901F7D-A85E-2AA3-F453-952DDDD70876}.wem		\Containers\Default Work Unit\SFX\Movement\FootstepsB\Tile\FootstepB_04_Tile		1528
 	371017042	C_ThrowQuip_V01	.cache\D9\{D961ACDB-C52D-4C30-504C-7EFE7CAB8D87}.wem		\Containers\Default Work Unit\VO\CharacterC\Throw\Quip or Silence\Quip\C_ThrowQuip_V01		18525
-	380654354	Pistol_03	.cache\EA\{EA006C6C-2F77-0B10-25B7-9AB3A95FB1AC}.wem		\Containers\Default Work Unit\SFX\Attacks\Dave\AttackPistol\Pistol_03		5055
 	384635705	PickUp_Money_02	.cache\25\{25673EC4-F7A0-9007-B1EA-9291181BFFC7}.wem		\Containers\Default Work Unit\SFX\Actions\PickUp\Money\PickUp_Money_02		24304
 	388256774	VO_B_Dodge_01	.cache\25\{25ABC0C4-9757-B969-C938-014C1ABFBD62}.wem		\Containers\Default Work Unit\VO\CharacterB\Dodge\Quip or Silence\VO_B_Dodge_01		5589
 	388350766	FootstepD_03_Tile	.cache\CA\{CA945791-C9F7-21AE-0F4D-EE39B8976409}.wem		\Containers\Default Work Unit\SFX\Movement\FootstepsD\Tile\FootstepD_03_Tile		6473
@@ -259,6 +255,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	569719630	MUS_B_1	.cache\2E\{2E9283B4-A0AD-FFB5-FC41-99ADDE796971}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_B\Round_1\MUS_B_1		597856
 	582357738	ABCD_2_DrumsRockS	.cache\F0\{F088F8EF-24EB-84F7-C7E9-CBEECBB2972F}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_B\Round_4\MUS_B3\Drums\ABCD_2_DrumsRockS		589435
 	587627795	A_Attack_03	.cache\53\{53B4BBB3-7D7D-4237-1BB9-8E7E55A0675E}.wem		\Containers\Default Work Unit\VO\CharacterA\AttackQuip\Attack\A_Attack_03		3592
+	589992553	D_AttackQuip_03	.cache\82\{82AE9269-8926-1E62-A4F8-2DDC056FCE6D}.wem		\Containers\Default Work Unit\VO\CharacterD\AttackQuip\D_AttackQuip_03		14141
 	593952616	FootstepC_02	.cache\FA\{FA1A12AE-3983-F6F5-FCA0-EC153876ECE8}.wem		\Containers\Default Work Unit\SFX\Movement\FootstepsC\Carpet\FootstepC_02		5526
 	598450474	VO_E_ImpactHeavy_04	.cache\59\{599B4CEF-7FAF-3611-2485-07D43CE351DE}.wem		\Containers\Default Work Unit\VO\CharacterE\ImpactHeavy\VO_E_ImpactHeavy_04		6893
 	600500171	VO_B_Roll_02	.cache\46\{46947D24-F506-21D2-90EC-B88221C40E6E}.wem		\Containers\Default Work Unit\VO\CharacterB\Dodge\Dodge\VO_B_Roll_02		7397
@@ -305,7 +302,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	780423143	MUS_C_1	.cache\76\{76A97C26-ACEC-256F-CB75-1C46EE632B20}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_C\Round_1\MUS_C_1		599873
 	793817075	A_AttackHeavy_02	.cache\FA\{FABD11D1-D7A3-FB1D-908F-5417DA03952B}.wem		\Containers\Default Work Unit\VO\CharacterA\AttackHeavy\A_AttackHeavy_02		5938
 	793956858	FootstepB_02_Tile	.cache\A4\{A46F9691-A7E2-808B-5216-3255F71A432B}.wem		\Containers\Default Work Unit\SFX\Movement\FootstepsB\Tile\FootstepB_02_Tile		2349
-	796238778	DoorSlideOpen	.cache\85\{853D7AA7-A93B-5A38-81EB-47632EB51429}.wem		\Containers\Default Work Unit\SFX\Environment\DoorSlideOpen		15016
 	799796383	D_Hit_05	.cache\AC\{AC456084-3A1D-3E84-0EFD-4AAC7164E83E}.wem		\Containers\Default Work Unit\VO\CharacterD\Hit\D_Hit_05		4664
 	806950712	D_Select_05	.cache\AB\{ABF7268A-4888-2AE6-5329-B62E744FC953}.wem		\Containers\Default Work Unit\VO\CharacterSelect\Select_D\D_Select_05		30831
 	807765666	VO_B_Hit_02	.cache\C6\{C6FF3FD2-DF47-2680-AF4D-3E428751E7D0}.wem		\Containers\Default Work Unit\VO\CharacterB\Hit\VO_B_Hit_02		5951
@@ -314,6 +310,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	814068947	Crunch_01	.cache\60\{60529098-EE42-3643-63ED-4DBFF304AEE5}.wem		\Containers\Default Work Unit\SFX\Impacts\Crunch\Crunch_01		9324
 	817365904	B_1_Brass	.cache\20\{2014B69F-6017-AEB9-4404-4BD5E28D0DF7}.wem		\Containers\Default Work Unit\MUSIC\MUS_Mission\MUS_Character\Character_B\Round_2\MUS_A_2\Other\B_1_Brass		283792
 	818446214	C_ThrowQuip_06	.cache\07\{07902C55-2312-5B3A-F5BA-3B9F990B8C39}.wem		\Containers\Default Work Unit\VO\CharacterC\Throw\Quip or Silence\Quip\C_ThrowQuip_06		13654
+	820641460	D_AttackQuip_04	.cache\73\{7391B31A-44C5-5DDD-530D-6CFB1AD053D0}.wem		\Containers\Default Work Unit\VO\CharacterD\AttackQuip\D_AttackQuip_04		9424
 	828278725	D_Hit_03	.cache\FA\{FA8F14B2-D6FF-B0AD-D38C-3B39F6AB6812}.wem		\Containers\Default Work Unit\VO\CharacterD\Hit\D_Hit_03		4628
 	828655390	VO_B_Dodge_06	.cache\E7\{E731FAEB-F096-3E3F-22EE-7D8BC0EB23C4}.wem		\Containers\Default Work Unit\VO\CharacterB\Dodge\Quip or Silence\VO_B_Dodge_06		7342
 	831517448	A_Hit_04	.cache\06\{06B395C6-B082-BB1C-F9EA-CCDCF51CD61F}.wem		\Containers\Default Work Unit\VO\CharacterA\Hit\A_Hit_04		3468
