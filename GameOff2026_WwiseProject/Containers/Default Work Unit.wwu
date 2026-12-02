@@ -176,6 +176,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepA_02" ID="{CE8B1670-8514-4DC1-A173-1D85554B0B76}" ShortID="278423062">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -198,6 +205,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepA_03" ID="{03385E11-BB3F-40EC-8FAA-83B2CB85696D}" ShortID="533122301">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -248,6 +262,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="FootstepA_02_Tile" ID="{BF57C57F-687D-400A-976A-9A2AF1AF8CD3}" ShortID="166936000">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -270,6 +291,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepA_03_Tile" ID="{B3CA590B-E2A7-44AC-9117-3088E6A756A4}" ShortID="385643067">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -342,6 +370,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="FootstepA_02_Concrete" ID="{1C11758B-6E4A-48F6-B66D-C1F613D0AA09}" ShortID="649349294">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -364,6 +399,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepA_03_Concrete" ID="{85A5E650-9E36-4A18-AB36-7850C5AB10B8}" ShortID="381722852">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -507,6 +549,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="FootstepB_03" ID="{E0D1EDD0-5F5C-4FD6-B3CA-B3F20702F6B7}" ShortID="302189761">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -529,6 +578,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_02" ID="{05EE810E-D3C6-4C9E-B88C-48C1D25DAEFE}" ShortID="377552152">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -573,6 +629,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_04" ID="{B4441BB2-5AC6-42F5-AB90-3024BCD7AF26}" ShortID="508926200">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -595,6 +658,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_05" ID="{739E3C6D-1269-4FAF-A230-0C61F71DAFF5}" ShortID="226961756">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -617,6 +687,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_06" ID="{A7E23BC2-5FBD-4A8E-99F7-F51E2F7F141B}" ShortID="846006092">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -667,6 +744,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="FootstepB_06_Concrete" ID="{43E0A191-DAB2-40C2-95C9-B192695F570A}" ShortID="103485045">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -689,6 +773,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_04_Concrete" ID="{F64D6C59-77A5-4429-B17A-6E1FD29C885E}" ShortID="500005202">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -711,6 +802,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_02_Concrete" ID="{D726B07F-03DC-428E-A6A3-18B646DAF951}" ShortID="739962461">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -733,6 +831,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_05_Concrete" ID="{59940706-9C07-474B-82FA-78BC454980F5}" ShortID="804907722">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -755,6 +860,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_03_Concrete" ID="{E4D85BC0-1041-4049-ACFA-D2B0785AA5DA}" ShortID="224900693">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -777,6 +889,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_01_Concrete" ID="{6ECA340A-7DCD-49FD-BDBA-84D70A085929}" ShortID="693671416">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -849,6 +968,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_02_Tile" ID="{278F573E-A6EE-4258-8228-FCC3B2D0B564}" ShortID="982769601">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -871,6 +997,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_03_Tile" ID="{3E6D7029-1790-4D05-A353-88DF1C391761}" ShortID="412971478">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -893,6 +1026,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_04_Tile" ID="{839EB3AA-394F-407A-BAF1-5984F2BC3A72}" ShortID="560512619">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -915,6 +1055,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_05_Tile" ID="{31FE697F-D4B7-4FED-8221-8D0666A74E77}" ShortID="360670135">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -937,6 +1084,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepB_06_Tile" ID="{5BF6737D-C054-4B36-8787-0D32C39397AD}" ShortID="1000879566">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1073,6 +1227,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepD_03" ID="{39FC6CF6-D6AF-48DB-A1CE-D97BE637EB74}" ShortID="62911784">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1095,6 +1256,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepD_02" ID="{DF119194-9AFE-4F1C-8634-8BC6AB10F8DE}" ShortID="652518019">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1167,6 +1335,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepD_02_Concrete" ID="{C2E9EB52-9460-4624-810A-D3639A9867FD}" ShortID="674088053">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1189,6 +1364,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepD_03_Concrete" ID="{9A62E724-BFA1-4A0A-96F0-345EC3D93E78}" ShortID="41471947">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1261,6 +1443,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepD_02_Tile" ID="{D59BE40A-3170-4D26-9D99-231A4A61F184}" ShortID="700460072">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1283,6 +1472,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepD_03_Tile" ID="{C777BD3B-76EF-4661-938B-2D202A653B9A}" ShortID="284849912">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1405,6 +1601,11 @@
 											<ChildrenList>
 												<Sound Name="FootstepC_03" ID="{9EFA5EF6-D3B9-4642-99C1-C7E801CB5172}" ShortID="696839102">
 													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
 														<Property Name="Pitch" Type="int32">
 															<ModifierList>
 																<ModifierInfo>
@@ -1477,6 +1678,11 @@
 												</Sound>
 												<Sound Name="FootstepC_02" ID="{E0BA03A0-DE72-4A52-9549-2C8BFFD3DB08}" ShortID="584293470">
 													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
 														<Property Name="Pitch" Type="int32">
 															<ModifierList>
 																<ModifierInfo>
@@ -1562,6 +1768,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepC_02_Concrete" ID="{BEBD9EA3-5763-4506-BA04-79B83E6B0CF2}" ShortID="1011267060">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1584,6 +1797,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepC_03_Concrete" ID="{A730424E-C03A-4BDB-B50F-9E1CFED91A1B}" ShortID="83047056">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1656,6 +1876,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepC_02_Tile" ID="{A8307A6C-E373-4E5E-B334-B233CD1E003E}" ShortID="552084262">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1678,6 +1905,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="FootstepC_03_Tile" ID="{B620FBA9-94F3-4680-9702-49FAE429B362}" ShortID="493177357">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1871,6 +2105,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="AttackHeavySwing_02" ID="{91AB7ADC-CE73-4AB5-A46E-3764B4E11E87}" ShortID="956412952">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -1893,6 +2134,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="AttackHeavySwing_03" ID="{0AFDE530-81E4-4B13-B17F-3EF652747732}" ShortID="116502579">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2210,6 +2458,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="Rifle_02" ID="{BB5E5047-DA63-4DB8-9931-0CCB0C54C125}" ShortID="595232457">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2232,6 +2487,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="Rifle_03" ID="{2020835A-74F7-43E1-A795-0396195D7CE1}" ShortID="735566913">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2319,6 +2581,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="Pistol_02" ID="{352AFC34-5404-43CF-B2D7-F29E76E20C31}" ShortID="46568948">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2341,6 +2610,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="Pistol_03" ID="{34A43C2D-18AE-47B3-9039-2D45C44CC3BE}" ShortID="95733315">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2411,6 +2687,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="ActionMineDefuse_02" ID="{A32AE0AB-1284-46A7-8F3A-A7B5AFC23AB5}" ShortID="90460994">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2433,6 +2716,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="ActionMineDefuse_03" ID="{E8E40B66-9D77-43F2-B3C5-DA01AEF69A21}" ShortID="486374253">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2588,6 +2878,13 @@
 											</ReferenceList>
 											<ChildrenList>
 												<Sound Name="PickUp_Money_02" ID="{155065C4-F0A4-4A1D-8AC9-A6C1EE161061}" ShortID="186112602">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2632,6 +2929,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="PickUp_Money_03" ID="{5A3C2323-64B1-4763-BC9A-D37675944947}" ShortID="705184195">
+													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2705,6 +3009,13 @@
 									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="Crunch_02" ID="{B43DF652-DF6C-449E-8DA6-B04EDA19966C}" ShortID="840657421">
+											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2727,6 +3038,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Crunch_03" ID="{3BA10F7A-5039-4F86-BAA7-17EB58428108}" ShortID="502904976">
+											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2838,6 +3156,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="CrunchHeavy_02" ID="{34F3A0BA-FA04-4355-9438-2CAE1495DA49}" ShortID="99496242">
+											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -2860,6 +3185,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="CrunchHeavy_03" ID="{A8D4AEFC-34E5-4C68-AE7A-796268D62774}" ShortID="803406565">
+											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -3146,6 +3478,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="UI_Hover" ID="{B69E88EC-1091-4476-87DB-7428D3C3B64B}" ShortID="8795846">
+									<PropertyList>
+										<Property Name="Inclusion" Type="bool">
+											<ValueList>
+												<Value>False</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -3168,6 +3507,13 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="UI_Select" ID="{6E3CCD4A-D88D-47DF-9F9D-2D6F7C445737}" ShortID="391631357">
+									<PropertyList>
+										<Property Name="Inclusion" Type="bool">
+											<ValueList>
+												<Value>False</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -3237,6 +3583,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Slowdown_02" ID="{69C31A2C-8B48-4B17-9E5B-FF7755A8561D}" ShortID="773498611">
+											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -3259,6 +3612,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="Slowdown_03" ID="{99F75FD7-1142-4935-A4DD-A929276F0FEB}" ShortID="195002050">
+											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{4ADFD3A0-A42B-432C-8502-1433439D5054}"/>
@@ -13204,6 +13564,11 @@
 									<ChildrenList>
 										<Sound Name="D_HitHeavy_03" ID="{7F6179E1-50B5-4085-A661-CD0D51EC058B}" ShortID="225374953">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
 														<Value>-6</Value>
@@ -13233,6 +13598,11 @@
 										</Sound>
 										<Sound Name="D_HitHeavy_05" ID="{AD25EBA1-DD95-49C4-8331-EF9E6617CFED}" ShortID="459721756">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
 														<Value>-6</Value>
@@ -13262,6 +13632,11 @@
 										</Sound>
 										<Sound Name="D_HitHeavy_07" ID="{11D7AEB4-25DA-4206-AE48-12CDBD59D5BA}" ShortID="45609599">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
 														<Value>-6</Value>
@@ -13349,6 +13724,11 @@
 										</Sound>
 										<Sound Name="D_HitHeavy_04" ID="{C468AF51-D5B4-4CCE-A851-87ED6E593426}" ShortID="183696838">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
 														<Value>-6</Value>
@@ -13378,6 +13758,11 @@
 										</Sound>
 										<Sound Name="D_HitHeavy_06" ID="{ED26AD5D-D673-4453-89B7-6B250818D477}" ShortID="1006706061">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
 														<Value>-6</Value>

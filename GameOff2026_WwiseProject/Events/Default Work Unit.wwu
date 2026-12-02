@@ -615,6 +615,7 @@
 								<Event Name="Play_SFX_DoorSlideOpen" ID="{388DF802-A380-4E4E-BD1C-F49CD5EE78A3}">
 									<PropertyList>
 										<Property Name="Color" Type="int16" Value="25"/>
+										<Property Name="Inclusion" Type="bool" Value="False"/>
 										<Property Name="OverrideColor" Type="bool" Value="True"/>
 									</PropertyList>
 									<ChildrenList>
@@ -630,6 +631,7 @@
 								<Event Name="Play_SFX_DoorSlideShut" ID="{32135886-32E2-4FE4-B958-B416DF9B4299}">
 									<PropertyList>
 										<Property Name="Color" Type="int16" Value="25"/>
+										<Property Name="Inclusion" Type="bool" Value="False"/>
 										<Property Name="OverrideColor" Type="bool" Value="True"/>
 									</PropertyList>
 									<ChildrenList>

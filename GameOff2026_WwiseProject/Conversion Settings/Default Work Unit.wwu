@@ -7,6 +7,7 @@
 					<PropertyList>
 						<Property Name="Channels" Type="int32">
 							<ValueList>
+								<Value Platform="Web">4</Value>
 								<Value Platform="Windows">4</Value>
 								<Value Platform="Mac">4</Value>
 								<Value Platform="Linux">4</Value>
@@ -14,6 +15,7 @@
 						</Property>
 						<Property Name="LRMix" Type="Real64">
 							<ValueList>
+								<Value Platform="Web">0</Value>
 								<Value Platform="Windows">0</Value>
 								<Value Platform="Mac">0</Value>
 								<Value Platform="Linux">0</Value>
@@ -21,6 +23,7 @@
 						</Property>
 						<Property Name="MaxSampleRate" Type="int32">
 							<ValueList>
+								<Value Platform="Web">48000</Value>
 								<Value Platform="Windows">48000</Value>
 								<Value Platform="Mac">48000</Value>
 								<Value Platform="Linux">48000</Value>
@@ -28,6 +31,7 @@
 						</Property>
 						<Property Name="MinSampleRate" Type="int32">
 							<ValueList>
+								<Value Platform="Web">0</Value>
 								<Value Platform="Windows">0</Value>
 								<Value Platform="Mac">0</Value>
 								<Value Platform="Linux">0</Value>
@@ -35,6 +39,7 @@
 						</Property>
 						<Property Name="SampleRate" Type="int32">
 							<ValueList>
+								<Value Platform="Web">0</Value>
 								<Value Platform="Windows">0</Value>
 								<Value Platform="Mac">0</Value>
 								<Value Platform="Linux">0</Value>
@@ -42,6 +47,9 @@
 						</Property>
 					</PropertyList>
 					<ConversionPluginInfoList>
+						<ConversionPluginInfo Platform="Web">
+							<ConversionPlugin Name="" ID="{5D7B4541-5613-49CA-ACFB-76D1B8014C0D}" PluginName="Vorbis" CompanyID="0" PluginID="4"/>
+						</ConversionPluginInfo>
 						<ConversionPluginInfo Platform="Windows">
 							<ConversionPlugin Name="" ID="{7707F248-D26A-4D17-884B-969BD6EB141C}" PluginName="Vorbis" CompanyID="0" PluginID="4"/>
 						</ConversionPluginInfo>
